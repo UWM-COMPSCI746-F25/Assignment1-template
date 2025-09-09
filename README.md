@@ -1,7 +1,5 @@
 # Assignment 1: Getting Started with Godot
 
-**Due: Tuesday, September 24, 11:59pm CDT**
-
 The purpose of the assignment is twofold:
 
 1. Complete the setup of the virtual reality hardware and software that we will be using in this course.
