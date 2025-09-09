@@ -102,10 +102,9 @@ In this step, you are going to add a GD script that animates one of the 3D objec
 
 Graded out of 10 points. 
 
-1. Submission includes APK file in the root directory (2)
 1. Project runs on the Quest (4)
-1. Scene contains at least four new objects (2)
-1. One of the objects is animated (2)
+1. Scene contains at least four new objects (3)
+1. One of the objects is animated (3)
 
 ## Submission
 
